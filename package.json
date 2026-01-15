@@ -1,5 +1,5 @@
 {
-  "name": "syntrix",
+  "name": "virtuo-edge",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -12,7 +12,7 @@
     "aos": "^2.3.4",
     "framer-motion": "^12.23.9",
     "lucide-react": "^0.526.0",
-    "next": "15.4.3",
+    "next": "^16.1.2",
     "nodemailer": "^7.0.5",
     "react": "19.1.0",
     "react-countup": "^6.5.3",

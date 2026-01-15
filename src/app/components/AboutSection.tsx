@@ -9,29 +9,29 @@ const stats = [
     value: 20,
     suffix: "+",
     label: "Projects Delivered",
-    color: "from-[#6C63FF] to-[#00D1FF]",
-    textColor: "text-[#6C63FF]",
+    color: "from-[#135ACD] to-[#FFFFFF]",
+    textColor: "text-[#135ACD]",
   },
   {
     value: 5,
     suffix: "+",
     label: "Years Experience",
-    color: "from-[#00D1FF] to-[#6C63FF]",
-    textColor: "text-[#00D1FF]",
+    color: "from-[#FFFFFF] to-[#135ACD]",
+    textColor: "text-[#FFFFFF]",
   },
   {
     value: 100,
     suffix: "%",
     label: "Client Satisfaction",
-    color: "from-[#6C63FF] to-[#00D1FF]",
-    textColor: "text-[#6C63FF]",
+    color: "from-[#135ACD] to-[#FFFFFF]",
+    textColor: "text-[#135ACD]",
   },
   {
     value: 24,
     suffix: "/7",
     label: "Support",
-    color: "from-[#00D1FF] to-[#6C63FF]",
-    textColor: "text-[#00D1FF]",
+    color: "from-[#FFFFFF] to-[#135ACD]",
+    textColor: "text-[#FFFFFF]",
   },
 ];
 
@@ -43,10 +43,10 @@ const AboutSection = () => {
   return (
     <section
       id="about"
-      className="relative bg-[#0F0F2D] py-16 px-4 md:px-6 lg:px-16 overflow-hidden text-white"
+      className="relative bg-[#0f1419] py-16 px-4 md:px-6 lg:px-16 overflow-hidden text-white"
     >
-      {/* Glowing Background Effect (left blob) */}
-      <div className="absolute left-0 top-0 w-[250px] h-[200px] bg-[#6C63FF]/30 blur-[150px] pointer-events-none z-0" />
+      {/* Smooth Background Light */}
+      <div className="absolute -right-40 top-1/3 w-[400px] h-[400px] rounded-full bg-[#135ACD]/8 blur-[100px] pointer-events-none" />
 
       <div className="relative z-10 container mx-auto grid lg:grid-cols-2 gap-12 items-center">
         {/* Left Text Content */}
@@ -74,7 +74,7 @@ const AboutSection = () => {
               data-aos="fade-up"
               data-aos-delay={index * 100}
             >
-              <div className="bg-[#0F0F2D]/80 backdrop-blur-md rounded-lg p-6 text-center w-[140px] h-[100px] flex flex-col items-center justify-center shadow-[0_0_15px_rgba(108,99,255,0.25)]">
+              <div className="bg-gradient-to-br from-[#1a2332] to-[#0f1419] backdrop-blur-md rounded-lg p-6 text-center w-[140px] h-[100px] flex flex-col items-center justify-center shadow-[0_0_20px_rgba(19,90,205,0.25)] border border-[#135ACD]/20">
                 <h3 className={`text-2xl font-semibold mb-1 ${stat.textColor}`}>
                   <CountUp
                     end={stat.value}

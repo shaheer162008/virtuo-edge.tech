@@ -42,14 +42,12 @@ export const Navbar = () => {
   }, [menuOpen]);
 
   return (
-    <nav className="bg-[#0F0F2D] py-6 px-6 lg:px-16 font-sans shadow-lg fixed w-full z-50">
+    <nav className="bg-[#0f1419] py-6 px-6 lg:px-16 font-sans shadow-lg shadow-[#135ACD]/20 fixed w-full z-50 border-b border-[#135ACD]/20">
       <div className="container mx-auto flex items-center justify-between">
         {/* Logo */}
-        <div className="flex items-center gap-3">
-          <img src="/syntrix-solutions-logo.png" alt="Logo" className="h-8 w-8" />
-          <span className="text-white text-xl font-semibold tracking-normal">
-            Syntrix Solutions
-          </span>
+        <div className="flex items-center gap-2">
+          <img src="/virtuo-edge-logo.png" alt="Logo" className="h-10 w-10" />
+          <img src="/virtuo-edge-text.png" alt="Virtuo Edge" className="h-8 w-auto" />
         </div>
 
         {/* Desktop Navigation */}
@@ -58,7 +56,7 @@ export const Navbar = () => {
             <li key={link.id}>
               <button
                 onClick={() => handleScroll(link.id)}
-                className="text-gray-200 hover:text-[#6C63FF] transition-colors text-base font-normal cursor-pointer"
+                className="text-gray-200 hover:text-[#135ACD] transition-colors text-base font-normal cursor-pointer"
               >
                 {link.name}
               </button>
@@ -68,7 +66,7 @@ export const Navbar = () => {
 
         {/* CTA Button */}
         <div className="hidden lg:block">
-          <button className="bg-gradient-to-r from-[#6C63FF] to-[#00D1FF] text-white px-6 py-3 rounded-lg text-xs font-semibold uppercase transition-all hover:opacity-90 shadow-lg hover:shadow-[#6C63FF]/20">
+          <button className="bg-gradient-to-r from-[#135ACD] to-[#1a6dd4] text-white px-6 py-3 rounded-lg text-xs font-bold uppercase transition-all hover:shadow-lg hover:shadow-[#135ACD]/40">
             Get a Quote
           </button>
         </div>
@@ -89,7 +87,7 @@ export const Navbar = () => {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="lg:hidden fixed inset-0 top-[88px] bg-[#0F0F2D]/95 backdrop-blur-sm z-50"
+            className="lg:hidden fixed inset-0 top-[88px] bg-[#0f1419] z-50"
           >
             <div className="container mx-auto py-6 px-6">
               <ul className="flex flex-col gap-6">
@@ -97,14 +95,14 @@ export const Navbar = () => {
                   <li key={link.id}>
                     <button
                       onClick={() => handleScroll(link.id)}
-                      className="text-gray-200 hover:text-[#6C63FF] transition-colors text-lg font-normal block py-2 w-full text-left"
+                      className="text-gray-100 hover:text-[#135ACD] transition-colors text-lg font-medium block py-3 w-full text-left border-b border-[#135ACD]/10"
                     >
                       {link.name}
                     </button>
                   </li>
                 ))}
                 <li className="pt-4">
-                  <button className="w-full bg-gradient-to-r from-[#6C63FF] to-[#00D1FF] text-white px-6 py-3 rounded-lg text-xs font-semibold uppercase transition-all hover:opacity-90 shadow-lg hover:shadow-[#6C63FF]/20">
+                  <button className="w-full bg-gradient-to-r from-[#135ACD] to-[#1a6dd4] text-white px-6 py-3 rounded-lg text-xs font-bold uppercase transition-all hover:shadow-lg hover:shadow-[#135ACD]/40">
                     Get a Quote
                   </button>
                 </li>

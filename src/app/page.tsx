@@ -5,6 +5,7 @@ import AboutSection from "@/app/components/AboutSection";
 import PortfolioSection from "@/app/components/PortfolioSection";
 import ContactSection from "@/app/components/ContactSection";
 import Footer from "@/app/components/Footer";
+import WhatsAppButton from "@/app/components/WhatsAppButton";
 
 
 export default function Home() {
@@ -17,6 +18,7 @@ export default function Home() {
       <PortfolioSection/>
       <ContactSection/>
       <Footer/>
+      <WhatsAppButton/>
     </div>
   );
 }
